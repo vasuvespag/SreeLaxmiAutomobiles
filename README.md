@@ -6,6 +6,10 @@ A fresh Next.js 16 + React 19 + TypeScript implementation intended for Vercel, M
 
 Dashboard; Joining & Enquiries; Bookings; Place Order; Sales & Invoices; Quotations; Daily Movement; Price & Product Lookup; Price Lists; Fitment Chart; Purchases; Suppliers; Workshop Services; Workers & Attendance; Retread Management; Other Products; Customer Accounts; Cash Book & Expenses; Bank Statements; GST & Returns; E-way Bills; Leads & Follow-ups; Marketing; Video Studio; Mascot & Brand Assets; Plain Memos; Administration; System Health; Expense Register; Monthly Stock; Bank Reconciliation; HSN & Tax Master; GST Audit; Month-End Closing; Order Portals; Bill Copies & Documents; Backup & Data; Attendance; Targets & Alerts.
 
+## UI restoration
+
+The Next.js interface has been restyled to follow the original Jagan Tyre Shop / Sree Laxmi Automobiles frontend design language: near-black workspace, charcoal panels, yellow primary actions, Cabinet Grotesk and IBM Plex Sans typography, compact left navigation, and the original automotive login wallpaper. The current Next.js module pages and MongoDB/API architecture remain in place; this is a visual-layer restoration, not a port of every legacy React/FastAPI business workflow.
+
 ## Deploy to Vercel
 
 1. Create a MongoDB Atlas cluster. Create a database user and allow network access from Vercel. For production, use Atlas network access guidance and least-privilege credentials.
